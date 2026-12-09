@@ -1,0 +1,68 @@
+.wordmark img { display: block; width: clamp(104px, 15vw, 165px); height: auto; }
+.footer-intro .wordmark { background: white; border-radius: 9px; padding: .35rem .6rem; }
+.product-card { display: flex; flex-direction: column; }
+.product-card img { display: block; width: 100%; height: 160px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem; }
+.location { display: grid; align-items: center; }
+.location-map { width: 100%; border: 1px solid var(--line); min-height: 260px; border-radius: 14px; }
+.button span.reserve-short { transform: none; }
+@media(max-width: 400px) { .nav { gap: 8px; } }
+
+.panel-title { font-size: clamp(2.35rem, 7vw, 4.7rem); }
+.client-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 20px; }
+.client-grid h2 { font-size: clamp(1.55rem, 4vw, 2.25rem); margin: 0 0 1rem; }
+.client-grid form { padding: clamp(12px, 3vw, 28px); }
+.client-grid [role=status] { color: #2144a2; margin: .5rem 0 0; }
+.client-grid [role=status]:empty { display: none; }
+.client-grid .consent { display: flex; align-items: center; gap: .6rem; }
+.client-grid .consent input { width: 1rem; min-height: 1rem; }
+#ficha { margin-top: 1rem; }
+#mensaje { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media(max-width: 740px) { .client-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Paleta de la plantilla moderna. */
+:root {
+  color-scheme: dark;
+  color: #f6f9fc;
+  background: #0d1929;
+  --blue: #87c6ff;
+  --ink: #f6f9fc;
+  --muted: #c4d1de;
+  --line: #354b65;
+  --lime: #ff6977;
+}
+.top, .site-footer, .process, .booking { background: #12223a; }
+.pulso-header .announcement { background: linear-gradient(105deg, #12223a, #174a80 70%, #792638); }
+.pulso-header nav { color: #f6f9fc; }
+.pulso-header { background: #0d1929; }
+.pulso-header .wordmark, .top .wordmark, .site-header .wordmark { background: #f5f8fc; border-radius: 8px; padding: .25rem .4rem; }
+.pulso-header .nav-links a, .pulso-header .mobile-menu summary { color: #f6f9fc; }
+.pulso-header .mobile-menu-links { background: #152740; border-color: var(--line); }
+.pulso-header .mobile-menu-links a { color: #f6f9fc; }
+.button, .pulso-header .nav-cta { background: var(--blue); color: #10243a; }
+.button:hover, .pulso-header .nav-cta:hover { background: #b9e1ff; color: #10243a; }
+.outline, .card, .card:nth-child(2), form { background: #152740; border-color: var(--line); color: #f6f9fc; }
+input, select, textarea { background: #0d1929; border-color: #577390; color: var(--ink); }
+.kicker, .demo-note, .client-grid [role=status], #acceso-estado { color: var(--blue); }
+.kicker span, .process-grid > div > span { color: var(--lime); }
+.kicker span { background: var(--lime); }
+.contact-icon { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; color: var(--blue); }
+.contact-icon:hover { color: white; border-color: var(--blue); }
+.header-actions { gap: .45rem; }
+#combos { padding-block: clamp(44px, 6vw, 90px); }
+.combo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.combo-grid .combo-card { flex-direction: column; padding: 0; overflow: hidden; }
+.combo-card > img { width: 100%; height: clamp(165px, 22vw, 265px); object-fit: cover; }
+.combo-card > div { padding: clamp(18px, 3vw, 30px); }
+.combo-card .outline { margin-top: .5rem; }
+#login { max-width: 490px; }
+#login-title, #panel-heading { font-size: clamp(1.45rem, 4vw, 2.05rem); }
+#login p { margin: 0; }
+#acceso-estado:empty { display: none; }
+.panel-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-block: 1rem 1.5rem; }
+@media(max-width: 740px) { .combo-grid { grid-template-columns: minmax(0, 1fr); } }
+@media(max-width: 460px) { .header-call { display: none; } }
+
+.reminder-box { margin-top: 1rem; padding: 1rem; background: #152740; border: 1px solid var(--line); border-radius: 14px; }
+#mensaje { font: inherit; line-height: 1.5; margin: 0 0 1rem; }
+.whatsapp-reminder { background: #226743; color: white; }
+.whatsapp-reminder:hover { background: #2a7750; color: white; }

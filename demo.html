@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es-NI">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Presupuestos y agenda · MENA Carwash</title>
+<link rel="stylesheet" href="pulso.css">
+<link rel="stylesheet" href="moderno.css">
+<link rel="stylesheet" href="reservas.css">
+<link rel="stylesheet" href="marca-moderna.css">
+<body>
+<header class="site-header"><nav class="wrap nav" aria-label="Navegación">
+  <a href="./" class="wordmark"><img src="assets/logo.webp" width="136" height="44" alt="MENA Carwash"></a>
+  <div class="actions"><a href="#reserva">Cotizar</a><a class="outline" href="#agenda">Administración</a></div>
+</nav></header>
+<main class="wrap section">
+  <h1 class="panel-title">Presupuestos y agenda</h1>
+  <p>Demo local. Usá datos ficticios. Las solicitudes se guardan en este navegador.</p>
+  <div class="client-grid">
+    <section class="booking-card" id="reserva">
+      <h2>Solicitá tu presupuesto</h2>
+      <form id="reservation">
+        <label>Paquete de ejemplo<select name="package" required>
+          <option value="">Elegí un paquete</option>
+          <option value="exterior">Lavado y aspirado</option>
+          <option value="interior">Interior profundo</option>
+          <option value="brillo">Brillo exterior</option>
+        </select></label>
+        <label>Tipo de vehículo<select name="vehicle" required><option value="">Elegí un tipo</option><option>Sedán</option><option>SUV</option><option>Pickup</option></select></label>
+        <div class="form-grid">
+          <label>Fecha preferida<input type="date" name="date" required></label>
+          <label>Hora preferida<input type="time" name="time" required></label>
+        </div>
+        <label>Nombre ficticio<input name="name" required maxlength="70"></label>
+        <div class="form-grid">
+          <label>Placa ficticia<input name="plate" required maxlength="16" placeholder="DEMO123"></label>
+          <label>Teléfono de prueba (opcional)<input name="phone" type="tel" maxlength="20" placeholder="0000 0001"></label>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent">Acepto recordatorios de retorno para esta prueba</label>
+        <div class="actions"><button class="button">Guardar solicitud</button><button class="outline" type="button" id="fill-example">Cargar ejemplo</button></div>
+      </form>
+      <p id="reservation-status" role="status"></p>
+    </section>
+    <section class="booking-card" id="agenda">
+      <h2>Agenda del negocio</h2>
+      <form id="admin-login" class="admin-login">
+        <h3>Ingresar como administrador</h3>
+        <p>Usuario <strong>admin</strong> y contraseña <strong>mena-demo</strong> para esta prueba local.</p>
+        <label>Usuario<input name="user" autocomplete="username" required></label>
+        <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+        <div class="actions">
+          <button class="button" type="submit">Ingresar</button>
+          <button class="outline" type="button" id="fill-admin">Usar datos de demo</button>
+        </div>
+        <p id="login-status" role="status"></p>
+      </form>
+      <div id="admin" hidden>
+        <div class="panel-toolbar"><p>Sesión de demostración</p><button id="exit" class="outline" type="button">Salir</button></div>
+        <ul class="demo-list" id="appointments"></ul>
+        <p id="agenda-status" role="status"></p>
+      </div>
+    </section>
+  </div>
+  <div id="follow-up" class="client-grid follow-up" hidden>
+    <section class="booking-card" id="historial">
+      <h2>Historial de visitas</h2>
+      <form id="search"><label>Placa o teléfono ficticio<input name="query" placeholder="DEMO123" required></label><button class="outline">Buscar historial</button></form>
+      <p id="search-status" role="status"></p>
+      <ul id="history-results" class="demo-list"></ul>
+    </section>
+    <section class="booking-card" id="retorno">
+      <h2>Campaña de retorno</h2>
+      <p>Clientes de prueba con permiso de seguimiento, al menos 30 días desde su última visita y sin una cita activa.</p>
+      <ul class="demo-list" id="campaign"></ul>
+    </section>
+  </div>
+  <dialog id="preview" class="booking-card" aria-labelledby="preview-title">
+    <h2 id="preview-title"></h2>
+    <p id="preview-recipient"></p>
+    <div class="reminder-box"><pre id="message"></pre></div>
+    <p><a id="local-return" class="text-link" hidden>Probar el enlace de regreso</a></p>
+    <p>Previsualización con datos ficticios. Si abrís WhatsApp, el envío es manual.</p>
+    <div class="actions">
+      <a id="open-whatsapp" class="button" target="_blank" rel="noopener noreferrer"><img src="assets/whatsapp.svg" alt="" width="20" height="20"> Abrir WhatsApp</a>
+      <form method="dialog"><button class="outline">Cerrar</button></form>
+    </div>
+  </dialog>
+</main>
+<script defer src="contact.js"></script><script defer src="demo.js"></script>
+</body>
+</html>
+

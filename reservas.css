@@ -1,0 +1,18 @@
+[hidden]{display:none!important}
+#reserva,#agenda{scroll-margin-top:1rem}
+.follow-up{margin-top:1.5rem}
+.demo-list{list-style:none;padding:0;margin:1rem 0}
+.demo-list li{border-top:1px solid #35506b;padding:1rem 0}
+.demo-list li p{margin:.35rem 0 .65rem}
+.demo-list button{margin:0 .4rem .4rem 0}
+#preview{width:min(42rem,calc(100% - 2rem));max-height:90vh;overflow:auto;background:#101f35;color:#fff;border:1px solid #44698b}
+#preview::backdrop{background:#050a14cc}
+#message{white-space:pre-wrap;overflow-wrap:anywhere}
+#preview form{margin:0}
+#open-whatsapp img{vertical-align:middle}
+a.wordmark img{object-fit:contain}
+
+.gift{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,26rem);gap:1.5rem;align-items:center}
+.gift img{width:100%;height:auto;border-radius:12px}
+.nav .wordmark img{max-width:100%}
+@media(max-width:680px){.gift{grid-template-columns:1fr}.gift img{max-width:20rem}.header-actions{gap:.25rem}.header-actions .contact-icon{min-width:36px}.header-actions .header-call{display:none}}

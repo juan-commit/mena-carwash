@@ -1,0 +1,115 @@
+/* Colores del logo de MENA Carwash. */
+:root {
+  color-scheme: light;
+  --ink: #29265f;
+  --blue: #29265f;
+  --muted: #53536c;
+  --line: #d9d9e8;
+  --lime: #00a9e0;
+  --mena-yellow: #ffe218;
+  --mena-cyan: #0078a6;
+  --mena-blue-light: #eaf9ff;
+  color: var(--ink);
+  background: white;
+}
+body, .pulso-header, .site-header, .top, .intro, .process, .booking, .site-footer {
+  background: white;
+}
+.pulso-header .announcement { background: var(--mena-yellow); }
+.pulso-header .announcement a, .pulso-header nav, .pulso-header .nav-links a,
+.pulso-header .mobile-menu summary, .pulso-header .mobile-menu-links a { color: var(--ink); }
+.pulso-header .mobile-menu-links { background: white; }
+.pulso-header .wordmark, .top .wordmark, .site-header .wordmark, .footer-intro .wordmark {
+  background: transparent;
+  padding: 0;
+}
+.wordmark img { width: clamp(102px,12vw,150px); height: auto; }
+.intro em { color: var(--mena-cyan); }
+.kicker span { background: var(--mena-yellow); }
+.hero-media { border-color: var(--line); }
+.hero-media .media-bottom { color: white; }
+.process, .site-footer, .accessories { border-block-start: 1px solid var(--line); }
+.process-grid > div > span { color: var(--mena-cyan); }
+.site-footer, .site-footer a, .site-footer h2 { color: var(--ink); }
+.site-footer .footer-links a:hover { color: var(--mena-cyan); }
+.footer-legal { border-color: var(--line); }
+.site-footer .footer-intro p, .site-footer .footer-legal small { color: var(--muted); }
+.button, .pulso-header .nav-cta, .site-footer .button { background: var(--blue); color: white; }
+.button:hover, .pulso-header .nav-cta:hover, .site-footer .button:hover { background: #403487; color: white; }
+.intro .button { background: var(--mena-yellow); color: var(--ink); }
+.intro .button:hover { background: #ffeb60; color: var(--ink); }
+.card, .card:nth-child(2), form, .outline { background: white; color: var(--ink); border-color: var(--line); }
+.outline:hover, .contact-icon:hover { background: var(--mena-blue-light); color: var(--ink); border-color: var(--mena-cyan); }
+input, select, textarea { background: white; color: var(--ink); border-color: #aaaac1; }
+.booking-card, #preview { background: white; color: var(--ink); border-color: var(--line); }
+.reminder-box { background: var(--mena-blue-light); color: var(--ink); border-color: var(--line); }
+.demo-list li { border-color: var(--line); }
+#preview form { background: transparent; padding: 0; border: 0; }
+:focus-visible { outline: 3px solid var(--mena-cyan); outline-offset: 4px; }
+.service-tools { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: 0 0 .75rem; }
+.service-tools p { margin: 0; font-size: .875rem; color: var(--muted); }
+.service-window {
+  --gap: clamp(.8rem,1.6vw,1.4rem);
+  --tile: clamp(245px,calc((100vw - 9rem) / 3),405px);
+  overflow: auto hidden;
+  width: 100%;
+  padding-block: .4rem 1rem;
+}
+.service-window.is-moving { overflow: hidden; }
+.service-track { display: flex; width: max-content; }
+.service-set { display: flex; gap: var(--gap); padding-inline-end: var(--gap); }
+.service-card { width: var(--tile); flex: none; padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.service-card img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+.service-card > div { padding: clamp(1rem,2.2vw,1.7rem); }
+.service-card h3 { margin: 0 0 .4rem; }
+.service-card p { margin: 0; }
+.service-window.is-moving .service-track { animation: services-right 40s linear infinite; }
+.service-window.is-moving:hover .service-track { animation-play-state: paused; }
+@keyframes services-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@media (max-width: 740px) {
+  .service-window { --tile: min(78vw,340px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-window.is-moving .service-track { animation-play-state: paused; }
+}
+
+#servicios {
+  min-height: auto;
+  padding-bottom: clamp(24px, 3vw, 44px);
+}
+.accessories {
+  min-height: auto;
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+.accessories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+.accessory-card { overflow: hidden; padding: 0; }
+.accessory-card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.accessory-card > div { padding: 1.25rem; }
+.accessory-card h3 { margin: 0 0 .5rem; }
+.accessory-card p, .accessories-actions p { margin: 0; color: var(--muted); }
+.accessories-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-top: 1.5rem; }
+.accessories-actions p { font-size: .875rem; }
+.admin-login { padding: 0; border: 0; }
+.admin-login h3 { margin-bottom: .4rem; }
+.admin-login #login-status:empty { display: none; }
+@media (max-width: 760px) { .accessories-grid { grid-template-columns: 1fr; } }
+
+/* Ajustes de la marca y la cotización de MENA Carwash. */
+.wordmark img { object-fit: contain; }
+.header-actions .contact-icon[data-contact="messenger"]:not([hidden]) { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 40px; }
+.combo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#appointments form { margin: .75rem 0; }
+#appointments form input { width: 100%; }
+@media (max-width: 760px) { .combo-grid { grid-template-columns: 1fr; } }
+@media (max-width: 400px) {
+  .pulso-header .wordmark img { width: 74px; }
+  .pulso-header .header-actions { gap: .2rem; }
+  .pulso-header .nav-cta { padding-inline: .55rem; min-width: 0; }
+}
